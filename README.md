@@ -1,67 +1,29 @@
-# Welcome to your Lovable project
+# Alalfy Blog - Front End
 
 > [!NOTE]
 > This is an older project, shared publicly as-is and free for anyone to use or learn from. It is no longer updated or maintained, and it does not reflect my current skills or the standard of my professional work, so please do not use it to evaluate me.
 
-## Project info
+An Arabic, right-to-left blog front end built with React and TypeScript. It reads posts and categories from a separate REST API (a Laravel blog backend) and also lists recent articles from the author's Medium feed.
 
-**URL**: https://lovable.dev/projects/c38ef22d-8e2f-4c53-bad1-51353d25b571
+## Tech stack
+- React 18 with TypeScript, built with Vite 5
+- React Router 6 for client-side routing
+- Tailwind CSS 3 with shadcn/ui (Radix UI) components
+- DOMPurify for sanitizing post HTML, react-syntax-highlighter for code blocks
 
-## How can I edit this code?
+## Features
+- Home page with hero posts, featured posts, latest posts and posts grouped by category
+- Post page (`/post/:slug`) that renders the post body as sanitized HTML with styled code blocks
+- Category page (`/category/:slug`) listing the posts of one category
+- Header and footer category menus loaded from the API
+- Recent Medium articles pulled from the RSS feed and shown as cards
+- Light and dark theme toggle, saved in the browser
+- A "hire me" section that links to the author's contact channels
+- Loading and error states while data is fetched
 
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/c38ef22d-8e2f-4c53-bad1-51353d25b571) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
+## Getting started
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+npm install
 npm run dev
 ```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-
-<!-- Security scan triggered at 2025-09-02 04:25:36 -->
+The API base URL is set in `src/lib/api.ts`.
